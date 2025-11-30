@@ -507,7 +507,7 @@ function estimateDailyGainForPlan(planId) {
   if (gameState.telepathyMods.bondingBoost) globalGrowthFactor *= 1.05;
 
   // 난이도 완화: 기본 성장률 상향
-  const organBaseFactor = 0.0045;
+  const organBaseFactor = 0.0030;
 
   let weightSum = 0;
   ORGANS.forEach(o => { weightSum += plan.weights[o.id] || 0; });
@@ -1340,3 +1340,4 @@ elEndDayBtn.addEventListener("click", () => {
 });
 
 newGame();
+
